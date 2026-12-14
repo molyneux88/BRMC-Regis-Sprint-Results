@@ -47,6 +47,7 @@ function renderHeader() {
         <select id="yearSelectDesktop">
           <option value="live">2026 (Live)</option>
           ${currentPage  === "personal" ? `<option value="all">All Time</option>` : ""}
+          <option value="2026">2026</option>
           <option value="2025">2025</option>
           <option value="2024">2024</option>
           <option value="2023">2023</option>
@@ -99,8 +100,9 @@ function renderHeader() {
       <!-- Mobile Dropdown (own section below buttons) -->
       <div class="mobile-only year-selector-container">
         <select id="yearSelectMobile">
-          <option value="live">2026 (Live)</option>
+          <option value="live">2027 (Live)</option>
           ${currentPage  === "personal" ? `<option value="all">All Time</option>` : ""}
+          <option value="2026">2026</option>
           <option value="2025">2025</option>
           <option value="2024">2024</option>
           <option value="2023">2023</option>
@@ -203,8 +205,9 @@ function updateStatusBar() {
           ? `
         <div class="year-selector-container">
           <select id="yearSelectStatus">
-            <option value="live">2026 (Live)</option>
+            <option value="live">2027 (Live)</option>
             <option value="all">All Time</option>
+            <option value="2026">2026</option>
             <option value="2025">2025</option>
             <option value="2024">2024</option>
             <option value="2023">2023</option>
@@ -254,8 +257,9 @@ function updateStatusBar() {
           ? `
         <div class="year-selector-container">
           <select id="yearSelectStatus">
-            <option value="live">2026 (Live)</option>            
+            <option value="live">2027 (Live)</option>            
             ${currentPage === "personal" ? `<option value="all">All Time</option>` : ""}
+            <option value="2026">2026</option>
             <option value="2025">2025</option>
             <option value="2024">2024</option>
             <option value="2023">2023</option>

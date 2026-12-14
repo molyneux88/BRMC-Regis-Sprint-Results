@@ -523,7 +523,7 @@ function renderAllTimePlaceholder() {
 }
 
 async function loadAllTimeData() {
-  const years = ["2026", "2025", "2024", "2023", "2022", "2019"];
+  const years = ["2027", "2026", "2025", "2024", "2023", "2022", "2019"];
 
   let combined = [];
 
@@ -531,7 +531,7 @@ async function loadAllTimeData() {
     try {
       let data;
 
-      if (year === "2026") {
+      if (year === "2027") {
         const res = await fetch(API_URL, { mode: "cors" });
         data = await res.json();
       } else {
