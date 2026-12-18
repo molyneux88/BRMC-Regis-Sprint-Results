@@ -45,7 +45,7 @@ function renderHeader() {
       <!-- Desktop Dropdown (now BELOW nav) -->
       <div class="year-selector-container">
         <select id="yearSelectDesktop">
-          <option value="live">2026 (Live)</option>
+          <option value="live">2027 (Live)</option>
           ${currentPage  === "personal" ? `<option value="all">All Time</option>` : ""}
           <option value="2026">2026</option>
           <option value="2025">2025</option>
